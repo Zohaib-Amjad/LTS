@@ -8,6 +8,8 @@ import json
 import joblib
 import numpy as np
 
+import utils.transport
+import utils.session
 def run_test_inference(distance_km, weight_kg, bag_count, luggage_type="Suitcase", tier="Standard (Ground Transport)", is_fragile=False):
     type_map = {
         'Document Pouch': 0, 'Backpack': 1, 'Suitcase': 2, 'Travel Bag': 3,
